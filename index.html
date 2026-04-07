@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vístete para tu cumpleaños VELINDA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Dancing+Script:wght@400;700&amp;display=swap');
+        
+        :root {
+            --tw-color-rose: #e11d48;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* Rosas decorativas de fondo */
+        .rose-bg {
+            position: absolute;
+            font-size: 4rem;
+            opacity: 0.15;
+            pointer-events: none;
+            animation: floatRose 25s infinite linear;
+            z-index: 0;
+        }
+        
+        @keyframes floatRose {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(720deg); }
+        }
+        
+        .title-font {
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .doll-container {
+            filter: drop-shadow(0 25px 25px rgb(244 63 94));
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .doll-container:hover {
+            transform: scale(1.03);
+        }
+        
+        .clothing-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .clothing-card:hover {
+            transform: scale(1.1) rotate(3deg);
+            box-shadow: 0 20px 25px -5px rgb(244 63 94);
+        }
+        
+        .layer {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .cake {
+            animation: cakeBob 3s infinite ease-in-out;
+        }
+        
+        .continue-btn {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-12 relative">
+    <!-- Rosas flotantes de fondo -->
+    <div class="rose-bg" style="left: 8%; animation-delay: 0s;">🌹</div>
+    <div class="rose-bg" style="left: 15%; animation-delay: 4s; font-size: 3.5rem;">🌺</div>
+    <div class="rose-bg" style="left: 22%; animation-delay: 8s;">🌹</div>
+    <div class="rose-bg" style="left: 78%; animation-delay: 2s;">🌺</div>
+    <div class="rose-bg" style="left: 85%; animation-delay: 12s; font-size: 4.5rem;">🌹</div>
+    <div class="rose-bg" style="left: 92%; animation-delay: 7s;">🌺</div>
+    <div class="rose-bg" style="left: 5%; animation-delay: 15s; font-size: 3rem;">🌹</div>
+    <div class="rose-bg" style="left: 95%; animation-delay: 18s;">🌹</div>
+
+    <div class="max-w-7xl mx-auto px-8 pt-8">
+        <!-- Cabecera elegante -->
+        <div class="flex items-center justify-between mb-10">
+            <!-- Título principal -->
+            <div class="flex flex-col">
+                <h1 class="title-font text-7xl font-bold text-rose-600 tracking-tighter drop-shadow-xl">
+                    Vístete para tu cumpleaños
+                </h1>
+                <h2 class="title-font text-8xl font-bold text-pink-500 tracking-[-4px] -mt-4 drop-shadow-2xl">
+                    VELINDA 💖
+                </h2>
+                <p class="text-rose-500 text-2xl font-medium mt-1 flex items-center gap-3">
+                    <span class="inline-block w-8 h-px bg-rose-400"></span>
+                    ¡Elige tu atuendo perfecto, princesa!
+                    <span class="inline-block w-8 h-px bg-rose-400"></span>
+                </p>
+            </div>
+
+            <!-- Pastel con detalles rojos -->
+            <div class="cake relative flex-shrink-0">
+                <svg width="180" height="180" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="drop-shadow-2xl">
+                    <!-- Base del pastel -->
+                    <rect x="35" y="125" width="130" height="45" rx="12" ry="12" fill="#f59e0b"/>
+                    <!-- Detalle rojo de glaseado inferior -->
+                    <rect x="35" y="125" width="130" height="12" rx="6" ry="6" fill="#e11d48"/>
+                    <!-- Primer piso -->
+                    <rect x="45" y="95" width="110" height="38" rx="10" ry="10" fill="#ec4899"/>
+                    <!-- Detalle rojo de glaseado -->
+                    <rect x="45" y="95" width="110" height="10" rx="5" ry="5" fill="#e11d48"/>
+                    <!-- Segundo piso -->
+                    <rect x="55" y="68" width="90" height="32" rx="8" ry="8" fill="#f59e0b"/>
+                    <!-- Detalle rojo superior -->
+                    <rect x="55" y="68" width="90" height="9" rx="4" ry="4" fill="#e11d48"/>
+                    <!-- Tercera capa pequeña -->
+                    <rect x="70" y="48" width="60" height="25" rx="8" ry="8" fill="#ec4899"/>
+                    <!-- Velas rojas -->
+                    <rect x="85" y="28" width="8" height="28" rx="4" ry="4" fill="#e11d48"/>
+                    <rect x="108" y="28" width="8" height="28" rx="4" ry="4" fill="#e11d48"/>
+                    <!-- Llamas -->
+                    <path d="M85 25 L89 12 L93 25 Z" fill="#f59e0b"/>
+                    <path d="M108 25 L112 12 L116 25 Z" fill="#f59e0b"/>
+                    <!-- Detalles de rosas en el pastel -->
+                    <circle cx="65" cy="115" r="7" fill="#e11d48"/>
+                    <circle cx="135" cy="115" r="7" fill="#e11d48"/>
+                    <circle cx="78" cy="85" r="6" fill="#e11d48"/>
+                    <circle cx="122" cy="85" r="6" fill="#e11d48"/>
+                    <!-- Brillitos -->
+                    <circle cx="110" cy="145" r="4" fill="#fff" opacity="0.7"/>
+                    <circle cx="75" cy="145" r="3" fill="#fff" opacity="0.7"/>
+                </svg>
+                <div class="absolute -top-3 -right-3 bg-white text-rose-600 text-xl font-bold px-4 py-1 rounded-2xl shadow-xl rotate-12 border-4 border-rose-300">
+                    ¡Feliz Cumpleaños!
+                </div>
+            </div>
+        </div>
+
+        <div class="flex gap-10">
+            <!-- Panel izquierdo: Atuendos (arrastrables) -->
+            <div class="w-80 bg-white/90 backdrop-blur-xl rounded-3xl p-8 shadow-2xl border border-pink-200 h-fit sticky top-8">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-10 h-10 bg-gradient-to-br from-rose-400 to-pink-500 rounded-2xl flex items-center justify-center text-3xl">👗</div>
+                    <h3 class="text-3xl font-bold text-rose-600 title-font">Vísteme, Velinda PELONA</h3>
+                </div>
+                
+                <!-- Categoría Vestidos -->
+                <div class="mb-8">
+                    <h4 class="uppercase text-pink-400 text-sm font-medium tracking-widest mb-4 flex items-center gap-2">
+                        <span class="text-xl">👗</span> VESTIDOS ELEGANTES
+                    </h4>
+                    <div class="grid grid-cols-1 gap-4">
+                        <!-- Vestido 1 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="dress"
+                             data-emoji="👗"
+                             data-colorclass="text-red-500"
+                             class="clothing-card bg-gradient-to-br from-red-100 to-pink-100 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex items-center gap-4 border border-red-200">
+                            <div class="text-7xl">👗</div>
+                            <div>
+                                <p class="font-semibold text-xl text-red-700">Vestido Rojo con Rosas</p>
+                                <p class="text-red-400 text-sm">Clásico y romántico</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Vestido 2 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="dress"
+                             data-emoji="👗"
+                             data-colorclass="text-pink-500"
+                             class="clothing-card bg-gradient-to-br from-pink-100 to-rose-100 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex items-center gap-4 border border-pink-200">
+                            <div class="text-7xl">👗</div>
+                            <div>
+                                <p class="font-semibold text-xl text-pink-700">Vestido Rosa Princesa</p>
+                                <p class="text-pink-400 text-sm">Suave y soñador</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Vestido 3 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="dress"
+                             data-emoji="👗"
+                             data-colorclass="text-blue-500"
+                             class="clothing-card bg-gradient-to-br from-blue-100 to-indigo-100 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex items-center gap-4 border border-blue-200">
+                            <div class="text-7xl">👗</div>
+                            <div>
+                                <p class="font-semibold text-xl text-blue-700">Vestido Azul Noche</p>
+                                <p class="text-blue-400 text-sm">Elegante y misterioso</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría Zapatos -->
+                <div class="mb-8">
+                    <h4 class="uppercase text-pink-400 text-sm font-medium tracking-widest mb-4 flex items-center gap-2">
+                        <span class="text-xl">👠</span> ZAPATOS
+                    </h4>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Zapato 1 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="shoes"
+                             data-emoji="👠"
+                             data-colorclass="text-red-600"
+                             class="clothing-card bg-gradient-to-br from-red-50 to-rose-50 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex flex-col items-center border border-red-200">
+                            <div class="text-6xl mb-2">👠</div>
+                            <p class="font-medium text-red-700">Rojos de Tacón</p>
+                        </div>
+                        <!-- Zapato 2 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="shoes"
+                             data-emoji="👠"
+                             data-colorclass="text-amber-400"
+                             class="clothing-card bg-gradient-to-br from-amber-50 to-yellow-50 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex flex-col items-center border border-amber-200">
+                            <div class="text-6xl mb-2">👠</div>
+                            <p class="font-medium text-amber-700">Dorados Brillantes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría Accesorios -->
+                <div>
+                    <h4 class="uppercase text-pink-400 text-sm font-medium tracking-widest mb-4 flex items-center gap-2">
+                        <span class="text-xl">💎</span> ACCESORIOS
+                    </h4>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Accesorio 1 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="accessory"
+                             data-emoji="🌹"
+                             data-colorclass="text-pink-500"
+                             class="clothing-card bg-gradient-to-br from-pink-50 to-rose-50 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex flex-col items-center border border-pink-200">
+                            <div class="text-6xl mb-2">🌹</div>
+                            <p class="font-medium text-pink-700">Collar de Rosas</p>
+                        </div>
+                        <!-- Accesorio 2 -->
+                        <div draggable="true" 
+                             ondragstart="dragStart(event)"
+                             data-category="accessory"
+                             data-emoji="👑"
+                             data-colorclass="text-yellow-400"
+                             class="clothing-card bg-gradient-to-br from-yellow-50 to-amber-50 p-5 rounded-2xl cursor-grab active:cursor-grabbing flex flex-col items-center border border-yellow-200">
+                            <div class="text-6xl mb-2">👑</div>
+                            <p class="font-medium text-yellow-700">Tiara de Princesa</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center text-pink-300 text-xs tracking-widest">
+                    ARRASTRA LOS ATUENDOS<br>CON EL RATÓN → A LA MUÑECA
+                </div>
+            </div>
+
+            <!-- Área central: Muñeca virtual -->
+            <div class="flex-1 flex flex-col items-center">
+                <div class="mb-6 flex items-center gap-3 bg-white/70 backdrop-blur rounded-3xl px-8 py-3 shadow-inner">
+                    <div class="text-4xl">🪄</div>
+                    <p class="text-3xl title-font text-rose-600 font-medium">Velinda pelona está esperando su look perfecto...</p>
+                    <div class="text-4xl">🪄</div>
+                </div>
+
+                <!-- Muñeca -->
+                <div id="doll" 
+                     class="doll-container relative w-[320px] h-[480px] bg-gradient-to-b from-[#fff0f5] via-[#fce7f3] to-[#f8d7e8] rounded-3xl border-[28px] border-pink-300 shadow-2xl overflow-hidden mx-auto"
+                     ondrop="drop(event)" 
+                     ondragover="allowDrop(event)">
+                    
+                    <!-- Cabello base -->
+                    <div class="absolute top-8 left-1/2 -translate-x-1/2 w-[200px] h-[130px] bg-gradient-to-br from-amber-800 to-rose-800 rounded-t-[120px] z-10"></div>
+                    
+                    <!-- Cabeza -->
+                    <div class="absolute top-12 left-1/2 -translate-x-1/2 w-44 h-44 bg-[#ffe5d0] rounded-full border-8 border-pink-200 shadow-inner z-20 flex items-center justify-center">
+                        <!-- Ojos -->
+                        <div class="absolute top-10 flex w-28 justify-between text-4xl">👀</div>
+                        <!-- Boca sonriente -->
+                        <div class="absolute top-24 text-5xl">🥰</div>
+                        <!-- Mejillas -->
+                        <div class="absolute top-16 left-8 w-5 h-5 bg-pink-300 rounded-full opacity-40"></div>
+                        <div class="absolute top-16 right-8 w-5 h-5 bg-pink-300 rounded-full opacity-40"></div>
+                    </div>
+
+                    <!-- Cuerpo base (ropa interior) -->
+                    <div class="absolute top-[190px] left-1/2 -translate-x-1/2 w-52 h-64 bg-gradient-to-b from-[#ffe5d0] to-[#f8d7e8] rounded-b-[100px] z-10"></div>
+                    
+                    <!-- Piernas base -->
+                    <div class="absolute top-[240px] left-[78px] w-20 h-[210px] bg-[#ffe5d0] rounded-b-[80px] rotate-[-14deg] z-10"></div>
+                    <div class="absolute top-[240px] right-[78px] w-20 h-[210px] bg-[#ffe5d0] rounded-b-[80px] rotate-[14deg] z-10"></div>
+                    
+                    <!-- Brazos base -->
+                    <div class="absolute top-[200px] -left-3 w-24 h-64 bg-[#ffe5d0] rounded-tl-[100px] rotate-[-45deg] z-10"></div>
+                    <div class="absolute top-[200px] -right-3 w-24 h-64 bg-[#ffe5d0] rounded-tr-[100px] rotate-[45deg] z-10"></div>
+
+                    <!-- CAPAS DE ROPA (se activan al arrastrar) -->
+                    
+                    <!-- Vestido -->
+                    <div id="dress-layer" class="layer hidden absolute top-[165px] left-1/2 -translate-x-1/2 w-[260px] h-[290px] z-30 flex items-end justify-center text-[230px] leading-none pointer-events-none"></div>
+                    
+                    <!-- Zapatos -->
+                    <div id="shoes-layer" class="layer hidden absolute bottom-4 left-1/2 -translate-x-1/2 w-[240px] h-28 z-40 flex justify-between items-end px-6 text-7xl pointer-events-none"></div>
+                    
+                    <!-- Accesorio -->
+                    <div id="accessory-layer" class="layer hidden absolute top-[55px] left-1/2 -translate-x-1/2 w-64 h-28 z-50 flex items-center justify-center text-7xl pointer-events-none drop-shadow-md"></div>
+                </div>
+
+                <p id="status-text" class="mt-8 text-pink-400 text-xl font-medium flex items-center gap-2">
+                    <span class="w-3 h-3 bg-pink-400 rounded-full animate-pulse"></span>
+                    Arrastra los atuendos para vestir a Velinda
+                </p>
+            </div>
+
+            <!-- Panel derecho: Instrucciones y estado -->
+            <div class="w-72 h-fit bg-white/80 backdrop-blur-xl rounded-3xl p-8 shadow-2xl border border-pink-200">
+                <h3 class="text-rose-500 text-2xl font-semibold mb-6 flex items-center gap-2">
+                    📋 Tu progreso
+                </h3>
+                
+                <div id="progress-dress" class="flex justify-between items-center mb-6 bg-rose-50 rounded-2xl p-4">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl">👗</span>
+                        <span class="font-medium">Vestido</span>
+                    </div>
+                    <div id="check-dress" class="text-3xl text-transparent">✅</div>
+                </div>
+                
+                <div id="progress-shoes" class="flex justify-between items-center mb-6 bg-rose-50 rounded-2xl p-4">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl">👠</span>
+                        <span class="font-medium">Zapatos</span>
+                    </div>
+                    <div id="check-shoes" class="text-3xl text-transparent">✅</div>
+                </div>
+                
+                <div id="progress-accessory" class="flex justify-between items-center mb-8 bg-rose-50 rounded-2xl p-4">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl">💎</span>
+                        <span class="font-medium">Accesorio</span>
+                    </div>
+                    <div id="check-accessory" class="text-3xl text-transparent">✅</div>
+                </div>
+
+                <!-- Botón Continuar -->
+                <div class="pt-6 border-t border-pink-200">
+                    <button onclick="handleContinue()" 
+                            id="continue-btn"
+                            disabled
+                            class="continue-btn w-full bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white text-3xl font-bold py-6 px-8 rounded-3xl shadow-xl flex items-center justify-center gap-4 disabled:from-rose-300 disabled:to-pink-300 disabled:cursor-not-allowed disabled:shadow-none">
+                        <span id="btn-text">CONTINUAR</span>
+                        <span class="text-4xl">→</span>
+                    </button>
+                    <p id="btn-hint" class="text-center text-pink-400 text-sm mt-4 font-medium">
+                        Viste completamente a Velinda Pelona para desbloquear
+                    </p>
+                </div>
+
+                <!-- Nota para la URL -->
+                <div class="mt-8 text-xs text-pink-300 text-center font-mono border border-dashed border-pink-300 rounded-2xl p-4">
+                    <strong>DETALLE:</strong><br>
+                    <span id="url-placeholder" class="block mt-2 text-rose-400">Eres simplemente lo mejor que me ah dado la vida y siempre lo seras</span>
+                    <small class="text-[10px]">(MI ROSA HERMOSA)</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Configuración Tailwind
+        function initTailwind() {
+            return {
+                config(userConfig = {}) {
+                    return {
+                        content: [],
+                        theme: {
+                            extend: {},
+                        },
+                        ...userConfig,
+                    }
+                },
+                theme: {
+                    extend: {},
+                },
+            }
+        }
+        
+        // Estado de la muñeca
+        let equipped = {
+            dress: false,
+            shoes: false,
+            accessory: false
+        }
+        
+        // Funciones de drag & drop
+        function allowDrop(ev) {
+            ev.preventDefault()
+        }
+        
+        function dragStart(ev) {
+            ev.dataTransfer.setData("category", ev.currentTarget.dataset.category)
+            ev.dataTransfer.setData("emoji", ev.currentTarget.dataset.emoji)
+            ev.dataTransfer.setData("colorclass", ev.currentTarget.dataset.colorclass)
+            ev.currentTarget.style.opacity = "0.6"
+        }
+        
+        function drop(ev) {
+            ev.preventDefault()
+            
+            const category = ev.dataTransfer.getData("category")
+            const emoji = ev.dataTransfer.getData("emoji")
+            const colorClass = ev.dataTransfer.getData("colorclass")
+            
+            // Marcar como equipado
+            equipped[category] = true
+            
+            // Actualizar la capa correspondiente
+            if (category === "dress") {
+                const layer = document.getElementById("dress-layer")
+                layer.innerHTML = `<span class="${colorClass} drop-shadow-2xl">${emoji}</span>`
+                layer.classList.remove("hidden")
+            } 
+            else if (category === "shoes") {
+                const layer = document.getElementById("shoes-layer")
+                layer.innerHTML = `
+                    <span class="${colorClass} drop-shadow-xl">${emoji}</span>
+                    <span class="${colorClass} drop-shadow-xl">${emoji}</span>
+                `
+                layer.classList.remove("hidden")
+            } 
+            else if (category === "accessory") {
+                const layer = document.getElementById("accessory-layer")
+                layer.innerHTML = `<span class="${colorClass} drop-shadow-2xl">${emoji}</span>`
+                layer.classList.remove("hidden")
+            }
+            
+            // Actualizar progreso
+            updateProgress()
+            
+            // Efecto visual en la muñeca
+            const doll = document.getElementById("doll")
+            doll.style.transform = "scale(1.08)"
+            setTimeout(() => {
+                doll.style.transform = "scale(1)"
+            }, 180)
+            
+            // Restaurar opacidad del elemento arrastrado
+            setTimeout(() => {
+                const cards = document.querySelectorAll('.clothing-card')
+                cards.forEach(card => card.style.opacity = "1")
+            }, 300)
+        }
+        
+        // Actualizar barra de progreso y botón
+        function updateProgress() {
+            const checks = {
+                dress: document.getElementById("check-dress"),
+                shoes: document.getElementById("check-shoes"),
+                accessory: document.getElementById("check-accessory")
+            }
+            
+            Object.keys(equipped).forEach(key => {
+                if (equipped[key]) {
+                    checks[key].classList.remove("text-transparent")
+                    checks[key].classList.add("text-green-500")
+                    checks[key].innerHTML = "✅"
+                }
+            })
+            
+            // Verificar si está completamente vestida
+            const isComplete = Object.values(equipped).every(Boolean)
+            const continueBtn = document.getElementById("continue-btn")
+            const btnText = document.getElementById("btn-text")
+            const btnHint = document.getElementById("btn-hint")
+            
+            if (isComplete) {
+                continueBtn.disabled = false
+                btnText.innerHTML = `¡VELINDA PELONA ESTÁ LISTA! <span class="text-4xl">🎉</span>`
+                btnHint.innerHTML = `<span class="text-emerald-400">¡Perfecto! Presiona para continuar</span>`
+                btnHint.classList.add("animate-pulse")
+                
+                // Mensaje de éxito
+                const status = document.getElementById("status-text")
+                status.innerHTML = `🌹 ¡Velinda luces espectacular! 🌹`
+                status.classList.add("text-emerald-500")
+            }
+        }
+        
+        // Función para continuar (con placeholder de URL)
+        function handleContinue() {
+            const isComplete = Object.values(equipped).every(Boolean)
+            if (!isComplete) return
+            
+            // === PON LA NUEVA URL DE LA SIGUIENTE PÁGINA AQUÍ ===
+            const nextPageURL = "https://alekkszz.github.io/ggzza/"
+            
+            console.log("%c✅ Redirigiendo a la siguiente página...", "color:#e11d48; font-size:18px; font-weight:bold")
+            window.location.href = nextPageURL
+        }
+        
+        // Inicialización
+        window.onload = function() {
+            initTailwind()
+            
+            // Mensaje de bienvenida en consola (solo para desarrollador)
+            console.log("%c🎀 Página 'Vístete para tu cumpleaños VELINDA PELONA' cargada correctamente", "color:#e11d48; font-family:monospace; font-size:14px")
+            console.log("→ Arrastra los atuendos con el ratón hacia la muñeca")
+            console.log("→ El botón 'Continuar' se desbloquea solo cuando Velinda pelona esté completamente vestida")
+            
+            // Pequeña animación inicial en la muñeca
+            setTimeout(() => {
+                const doll = document.getElementById("doll")
+                doll.style.transitionDuration = "800ms"
+                doll.style.transform = "rotate(-6deg)"
+                setTimeout(() => {
+                    doll.style.transform = "rotate(6deg)"
+                }, 300)
+                setTimeout(() => {
+                    doll.style.transform = "rotate(0deg)"
+                    doll.style.transitionDuration = "400ms"
+                }, 800)
+            }, 1200)
+        }
+    </script>
+</body>
+</html>
